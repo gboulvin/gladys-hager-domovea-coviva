@@ -16,6 +16,10 @@ Open the **Configuration** tab of the integration and fill in the requested fiel
 
 The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
 
+## Scenes and dashboards
+
+The integration ships demo entries (still the template's, not yet backed by the Hager cloud): the **Motion detected** trigger, the **Identify a device** scene action and the **Demo status** dashboard widget. All their texts are available in English, French, German and Spanish.
+
 ## Help
 
 A question or a problem? Ask on the [Gladys community forum](https://community.gladysassistant.com) or open an issue on the [GitHub repository](https://github.com/gboulvin/gladys-hager-domovea-coviva/issues).

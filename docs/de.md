@@ -16,6 +16,10 @@ Hager domovea / coviva-Integration für Gladys Assistant.
 
 Die von der Integration gefundenen Geräte erscheinen in Gladys. Sie können sie zu Ihren Dashboards hinzufügen und in Ihren Szenen verwenden.
 
+## Szenen und Dashboards
+
+Die Integration liefert Demo-Einträge (noch die der Vorlage, noch nicht mit der Hager-Cloud verbunden): den Auslöser **Bewegung erkannt**, die Szenenaktion **Gerät identifizieren** und das Dashboard-Widget **Demo-Status**. Alle Texte gibt es auf Deutsch, Englisch, Französisch und Spanisch.
+
 ## Hilfe
 
 Eine Frage oder ein Problem? Fragen Sie im [Forum der Gladys-Community](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-hager-domovea-coviva/issues).

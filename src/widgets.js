@@ -41,10 +41,16 @@ const DEMO_STATUS_ACTIONS = { IDENTIFY_LIGHT: 'identify_light' };
 
 // How the plug transport reads in the status list.
 const TRANSPORT_STATUS = {
-  [DEVICE_TRANSPORTS.LOCAL]: { value: { en: 'Local', fr: 'Locale' }, color: WIDGET_COLORS.SUCCESS },
-  [DEVICE_TRANSPORTS.CLOUD]: { value: { en: 'Cloud', fr: 'Cloud' }, color: WIDGET_COLORS.INFO },
+  [DEVICE_TRANSPORTS.LOCAL]: {
+    value: { en: 'Local', fr: 'Locale', de: 'Lokal', es: 'Local' },
+    color: WIDGET_COLORS.SUCCESS,
+  },
+  [DEVICE_TRANSPORTS.CLOUD]: {
+    value: { en: 'Cloud', fr: 'Cloud', de: 'Cloud', es: 'Nube' },
+    color: WIDGET_COLORS.INFO,
+  },
   [DEVICE_TRANSPORTS.UNREACHABLE]: {
-    value: { en: 'Unreachable', fr: 'Injoignable' },
+    value: { en: 'Unreachable', fr: 'Injoignable', de: 'Nicht erreichbar', es: 'Inaccesible' },
     color: WIDGET_COLORS.DANGER,
   },
 };
@@ -61,7 +67,12 @@ function plugConnectionStatus(gladys, config) {
   const { value, color } = TRANSPORT_STATUS[transport];
   if (degraded) {
     return {
-      value: { en: `${value.en} (degraded mode)`, fr: `${value.fr} (mode dégradé)` },
+      value: {
+        en: `${value.en} (degraded mode)`,
+        fr: `${value.fr} (mode dégradé)`,
+        de: `${value.de} (eingeschränkter Modus)`,
+        es: `${value.es} (modo degradado)`,
+      },
       color: WIDGET_COLORS.WARNING,
     };
   }
@@ -86,7 +97,7 @@ export const WIDGETS = {
           // the core's real-time path. No TTL, no nudge involved.
           {
             type: 'value',
-            label: { en: 'Temperature', fr: 'Température' },
+            label: { en: 'Temperature', fr: 'Température', de: 'Temperatur', es: 'Temperatura' },
             icon: 'thermometer',
             device_feature: featureExternalId(
               gladys,
@@ -97,7 +108,12 @@ export const WIDGETS = {
           },
           {
             type: 'value',
-            label: { en: 'Office plug', fr: 'Prise du bureau' },
+            label: {
+              en: 'Office plug',
+              fr: 'Prise du bureau',
+              de: 'Büro-Steckdose',
+              es: 'Enchufe de la oficina',
+            },
             icon: 'zap',
             device_feature: featureExternalId(
               gladys,
@@ -112,12 +128,22 @@ export const WIDGETS = {
             type: 'status',
             items: [
               {
-                label: { en: 'Plug connection', fr: 'Connexion de la prise' },
+                label: {
+                  en: 'Plug connection',
+                  fr: 'Connexion de la prise',
+                  de: 'Steckdosenverbindung',
+                  es: 'Conexión del enchufe',
+                },
                 icon: 'wifi',
                 ...plugConnectionStatus(gladys, config),
               },
               {
-                label: { en: 'Observed location', fr: 'Position observée' },
+                label: {
+                  en: 'Observed location',
+                  fr: 'Position observée',
+                  de: 'Beobachteter Standort',
+                  es: 'Ubicación observada',
+                },
                 icon: 'map-pin',
                 value: `${config.latitude.toFixed(2)}, ${config.longitude.toFixed(2)}`,
                 color: WIDGET_COLORS.NEUTRAL,
@@ -128,7 +154,12 @@ export const WIDGETS = {
           // receives user input (a dashboard can hang on a public wall).
           {
             type: 'button',
-            label: { en: 'Identify the light', fr: 'Identifier la lampe' },
+            label: {
+              en: 'Identify the light',
+              fr: 'Identifier la lampe',
+              de: 'Lampe identifizieren',
+              es: 'Identificar la luz',
+            },
             icon: 'eye',
             style: 'secondary',
             action: {

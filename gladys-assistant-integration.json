@@ -18,27 +18,51 @@
     {
       "key": "intro",
       "type": "section",
-      "label": { "en": "Getting started", "fr": "Pour commencer" },
+      "label": {
+        "en": "Getting started",
+        "fr": "Pour commencer",
+        "de": "Erste Schritte",
+        "es": "Primeros pasos"
+      },
       "description": {
         "en": "The demo weather station reads real data from the free Open-Meteo API: pick the coordinates to observe. No account, no API key.",
-        "fr": "La station météo de démonstration lit de vraies données via l'API gratuite Open-Meteo : choisissez les coordonnées à observer. Pas de compte, pas de clé d'API."
+        "fr": "La station météo de démonstration lit de vraies données via l'API gratuite Open-Meteo : choisissez les coordonnées à observer. Pas de compte, pas de clé d'API.",
+        "de": "Die Demo-Wetterstation liest echte Daten der kostenlosen Open-Meteo-API: Wähle die zu beobachtenden Koordinaten. Kein Konto, kein API-Schlüssel.",
+        "es": "La estación meteorológica de demostración lee datos reales de la API gratuita Open-Meteo: elige las coordenadas a observar. Sin cuenta ni clave de API."
       },
       "links": [
         {
           "url": "https://open-meteo.com/en/docs",
-          "label": { "en": "Open-Meteo documentation", "fr": "Documentation Open-Meteo" }
+          "label": {
+            "en": "Open-Meteo documentation",
+            "fr": "Documentation Open-Meteo",
+            "de": "Open-Meteo-Dokumentation",
+            "es": "Documentación de Open-Meteo"
+          }
         }
       ]
     },
     {
       "key": "latitude",
       "type": "number",
-      "label": { "en": "Latitude", "fr": "Latitude" },
+      "label": {
+        "en": "Latitude",
+        "fr": "Latitude",
+        "de": "Breitengrad",
+        "es": "Latitud"
+      },
       "description": {
         "en": "Latitude used for the demo weather sensor.",
-        "fr": "Latitude utilisée par le capteur météo de démonstration."
+        "fr": "Latitude utilisée par le capteur météo de démonstration.",
+        "de": "Breitengrad für den Demo-Wettersensor.",
+        "es": "Latitud usada por el sensor meteorológico de demostración."
       },
-      "placeholder": { "en": "e.g. 48.8566", "fr": "ex. 48.8566" },
+      "placeholder": {
+        "en": "e.g. 48.8566",
+        "fr": "ex. 48.8566",
+        "de": "z. B. 48.8566",
+        "es": "p. ej. 48.8566"
+      },
       "required": true,
       "default": 48.8566,
       "min": -90,
@@ -47,12 +71,24 @@
     {
       "key": "longitude",
       "type": "number",
-      "label": { "en": "Longitude", "fr": "Longitude" },
+      "label": {
+        "en": "Longitude",
+        "fr": "Longitude",
+        "de": "Längengrad",
+        "es": "Longitud"
+      },
       "description": {
         "en": "Longitude used for the demo weather sensor.",
-        "fr": "Longitude utilisée par le capteur météo de démonstration."
+        "fr": "Longitude utilisée par le capteur météo de démonstration.",
+        "de": "Längengrad für den Demo-Wettersensor.",
+        "es": "Longitud usada por el sensor meteorológico de demostración."
       },
-      "placeholder": { "en": "e.g. 2.3522", "fr": "ex. 2.3522" },
+      "placeholder": {
+        "en": "e.g. 2.3522",
+        "fr": "ex. 2.3522",
+        "de": "z. B. 2.3522",
+        "es": "p. ej. 2.3522"
+      },
       "required": true,
       "default": 2.3522,
       "min": -180,
@@ -61,21 +97,49 @@
     {
       "key": "unit",
       "type": "select",
-      "label": { "en": "Temperature unit", "fr": "Unité de température" },
+      "label": {
+        "en": "Temperature unit",
+        "fr": "Unité de température",
+        "de": "Temperatureinheit",
+        "es": "Unidad de temperatura"
+      },
       "required": false,
       "default": "celsius",
       "options": [
-        { "value": "celsius", "label": { "en": "Celsius", "fr": "Celsius" } },
-        { "value": "fahrenheit", "label": { "en": "Fahrenheit", "fr": "Fahrenheit" } }
+        {
+          "value": "celsius",
+          "label": {
+            "en": "Celsius",
+            "fr": "Celsius",
+            "de": "Celsius",
+            "es": "Celsius"
+          }
+        },
+        {
+          "value": "fahrenheit",
+          "label": {
+            "en": "Fahrenheit",
+            "fr": "Fahrenheit",
+            "de": "Fahrenheit",
+            "es": "Fahrenheit"
+          }
+        }
       ]
     },
     {
       "key": "poll_frequency",
       "type": "number",
-      "label": { "en": "Refresh interval (s)", "fr": "Intervalle de rafraîchissement (s)" },
+      "label": {
+        "en": "Refresh interval (s)",
+        "fr": "Intervalle de rafraîchissement (s)",
+        "de": "Aktualisierungsintervall (s)",
+        "es": "Intervalo de actualización (s)"
+      },
       "description": {
         "en": "How often sensors are polled, in seconds (one minute minimum).",
-        "fr": "Fréquence d'interrogation des capteurs, en secondes (une minute minimum)."
+        "fr": "Fréquence d'interrogation des capteurs, en secondes (une minute minimum).",
+        "de": "Wie oft die Sensoren abgefragt werden, in Sekunden (mindestens eine Minute).",
+        "es": "Frecuencia de consulta de los sensores, en segundos (mínimo un minuto)."
       },
       "required": false,
       "default": 300,
@@ -86,18 +150,33 @@
   "actions": [
     {
       "key": "test_weather",
-      "label": { "en": "Test the weather provider", "fr": "Tester le fournisseur météo" },
+      "label": {
+        "en": "Test the weather provider",
+        "fr": "Tester le fournisseur météo",
+        "de": "Wetterdienst testen",
+        "es": "Probar el proveedor meteorológico"
+      },
       "timeout_seconds": 30
     },
     {
       "key": "identify",
-      "label": { "en": "Identify a device", "fr": "Identifier un appareil" },
+      "label": {
+        "en": "Identify a device",
+        "fr": "Identifier un appareil",
+        "de": "Gerät identifizieren",
+        "es": "Identificar un dispositivo"
+      },
       "fields": [
         {
           "key": "device",
           "type": "select",
           "source": "devices",
-          "label": { "en": "Device", "fr": "Appareil" },
+          "label": {
+            "en": "Device",
+            "fr": "Appareil",
+            "de": "Gerät",
+            "es": "Dispositivo"
+          },
           "required": true
         }
       ]
@@ -106,25 +185,58 @@
   "scene_triggers": [
     {
       "key": "motion_detected",
-      "label": { "en": "Motion detected", "fr": "Mouvement détecté" },
+      "label": {
+        "en": "Motion detected",
+        "fr": "Mouvement détecté",
+        "de": "Bewegung erkannt",
+        "es": "Movimiento detectado"
+      },
       "description": {
         "en": "A demo motion sensor saw a person or an animal move.",
-        "fr": "Un détecteur de démonstration a vu bouger une personne ou un animal."
+        "fr": "Un détecteur de démonstration a vu bouger une personne ou un animal.",
+        "de": "Ein Demo-Bewegungsmelder hat eine Person oder ein Tier erkannt.",
+        "es": "Un detector de movimiento de demostración vio moverse a una persona o un animal."
       },
       "fields": [
         {
           "key": "device",
           "type": "select",
           "source": "devices",
-          "label": { "en": "Sensor", "fr": "Détecteur" }
+          "label": {
+            "en": "Sensor",
+            "fr": "Détecteur",
+            "de": "Sensor",
+            "es": "Detector"
+          }
         },
         {
           "key": "target",
           "type": "multi_select",
-          "label": { "en": "What moved", "fr": "Ce qui a bougé" },
+          "label": {
+            "en": "What moved",
+            "fr": "Ce qui a bougé",
+            "de": "Was sich bewegt hat",
+            "es": "Qué se movió"
+          },
           "options": [
-            { "value": "person", "label": { "en": "Person", "fr": "Personne" } },
-            { "value": "animal", "label": { "en": "Animal", "fr": "Animal" } }
+            {
+              "value": "person",
+              "label": {
+                "en": "Person",
+                "fr": "Personne",
+                "de": "Person",
+                "es": "Persona"
+              }
+            },
+            {
+              "value": "animal",
+              "label": {
+                "en": "Animal",
+                "fr": "Animal",
+                "de": "Tier",
+                "es": "Animal"
+              }
+            }
           ]
         }
       ],
@@ -132,7 +244,12 @@
         {
           "key": "target",
           "type": "string",
-          "label": { "en": "What moved", "fr": "Ce qui a bougé" }
+          "label": {
+            "en": "What moved",
+            "fr": "Ce qui a bougé",
+            "de": "Was sich bewegt hat",
+            "es": "Qué se movió"
+          }
         }
       ]
     }
@@ -140,10 +257,17 @@
   "scene_actions": [
     {
       "key": "identify_device",
-      "label": { "en": "Identify a device", "fr": "Identifier un appareil" },
+      "label": {
+        "en": "Identify a device",
+        "fr": "Identifier un appareil",
+        "de": "Gerät identifizieren",
+        "es": "Identificar un dispositivo"
+      },
       "description": {
         "en": "Make a device signal itself (the demo light blinks).",
-        "fr": "Fait se signaler un appareil (la lampe de démonstration clignote)."
+        "fr": "Fait se signaler un appareil (la lampe de démonstration clignote).",
+        "de": "Lässt ein Gerät sich bemerkbar machen (die Demo-Lampe blinkt).",
+        "es": "Hace que un dispositivo se señale (la luz de demostración parpadea)."
       },
       "timeout_seconds": 15,
       "fields": [
@@ -151,7 +275,12 @@
           "key": "device",
           "type": "select",
           "source": "devices",
-          "label": { "en": "Device", "fr": "Appareil" },
+          "label": {
+            "en": "Device",
+            "fr": "Appareil",
+            "de": "Gerät",
+            "es": "Dispositivo"
+          },
           "required": true
         }
       ],
@@ -159,7 +288,12 @@
         {
           "key": "signalled",
           "type": "boolean",
-          "label": { "en": "Device signalled", "fr": "Appareil signalé" }
+          "label": {
+            "en": "Device signalled",
+            "fr": "Appareil signalé",
+            "de": "Gerät signalisiert",
+            "es": "Dispositivo señalizado"
+          }
         }
       ]
     }
@@ -167,10 +301,17 @@
   "widgets": [
     {
       "key": "demo_status",
-      "label": { "en": "Demo status", "fr": "État de la démo" },
+      "label": {
+        "en": "Demo status",
+        "fr": "État de la démo",
+        "de": "Demo-Status",
+        "es": "Estado de la demo"
+      },
       "description": {
         "en": "Live temperature and plug power, plug connection and observed location.",
-        "fr": "Température et puissance en direct, connexion de la prise, position observée."
+        "fr": "Température et puissance en direct, connexion de la prise, position observée.",
+        "de": "Live-Temperatur und Steckdosenleistung, Steckdosenverbindung und beobachteter Standort.",
+        "es": "Temperatura y potencia del enchufe en directo, conexión del enchufe y ubicación observada."
       },
       "icon": "activity",
       "action_timeout_seconds": 15
