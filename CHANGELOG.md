@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-01
+
 ### Changed
 
 - All manifest texts, widget content and action messages are now also in German and Spanish.
@@ -21,7 +23,8 @@ the notes of the version's GitHub Release.
 
 - First version of the Hager domovea / coviva integration, created from the Gladys JavaScript template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-hager-domovea-coviva/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/gboulvin/gladys-hager-domovea-coviva/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/gboulvin/gladys-hager-domovea-coviva/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/gboulvin/gladys-hager-domovea-coviva/releases/tag/v1.1.0
 
 - Real catalog descriptions in English, French, German and Spanish.
