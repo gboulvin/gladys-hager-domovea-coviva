@@ -15,4 +15,5 @@ the notes of the version's GitHub Release.
 - First version of the Hager domovea / coviva integration, created from the Gladys JavaScript template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-hager-domovea-coviva/commits/main
+
 - Real catalog descriptions in English, French, German and Spanish.
