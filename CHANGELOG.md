@@ -10,10 +10,13 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-01
+
 ### Added
 
 - First version of the Hager domovea / coviva integration, created from the Gladys JavaScript template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-hager-domovea-coviva/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-hager-domovea-coviva/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-hager-domovea-coviva/releases/tag/v1.1.0
 
 - Real catalog descriptions in English, French, German and Spanish.
