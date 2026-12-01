@@ -10,6 +10,11 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- All manifest texts, widget content and action messages are now also in German and Spanish.
+- Documentation: new scenes and dashboards section in the four languages.
+
 ## [1.1.0] - 2026-12-01
 
 ### Added

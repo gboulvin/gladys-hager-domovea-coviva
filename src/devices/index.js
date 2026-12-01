@@ -144,10 +144,14 @@ export async function identifyDevice(gladys, externalId, config) {
     return {
       en: 'This device has no way to signal itself.',
       fr: 'Cet appareil ne peut pas se signaler.',
+      de: 'Dieses Gerät kann sich nicht bemerkbar machen.',
+      es: 'Este dispositivo no puede señalizarse.',
     };
   }
   return {
     en: 'Look around: the device is signalling itself.',
     fr: "Regardez autour de vous : l'appareil se signale.",
+    de: 'Sieh dich um: Das Gerät macht sich bemerkbar.',
+    es: 'Mira a tu alrededor: el dispositivo se está señalizando.',
   };
 }

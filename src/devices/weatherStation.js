@@ -95,6 +95,8 @@ export const weatherStation = {
       return {
         en: `Weather provider OK: ${temperature}° / ${humidity}% right now.`,
         fr: `Fournisseur météo OK : ${temperature}° / ${humidity}% actuellement.`,
+        de: `Wetterdienst OK: aktuell ${temperature}° / ${humidity}%.`,
+        es: `Proveedor meteorológico OK: ${temperature}° / ${humidity}% ahora mismo.`,
       };
     },
   },

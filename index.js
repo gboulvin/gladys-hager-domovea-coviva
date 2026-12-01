@@ -171,6 +171,8 @@ gladys.on('connected', async () => {
       .setConnectionStatus(false, {
         en: 'Initialization failed, check the integration logs.',
         fr: "L'initialisation a échoué, consultez les logs de l'intégration.",
+        de: 'Die Initialisierung ist fehlgeschlagen, siehe Integrations-Logs.',
+        es: 'La inicialización falló, consulta los registros de la integración.',
       })
       .catch(() => {});
   }

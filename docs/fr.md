@@ -16,6 +16,10 @@ Ouvrez l'onglet **Configuration** de l'intégration et remplissez les champs dem
 
 Les appareils trouvés par l'intégration apparaissent dans Gladys. Vous pouvez les ajouter à vos tableaux de bord et les utiliser dans vos scènes.
 
+## Scènes et tableaux de bord
+
+L'intégration fournit des entrées de démonstration (celles du modèle, pas encore reliées au cloud Hager) : le déclencheur **Mouvement détecté**, l'action de scène **Identifier un appareil** et le widget **État de la démo**. Tous leurs textes existent en français, anglais, allemand et espagnol.
+
 ## Aide
 
 Une question ou un problème ? Posez-la sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez une issue sur le [dépôt GitHub](https://github.com/gboulvin/gladys-hager-domovea-coviva/issues).

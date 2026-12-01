@@ -124,6 +124,8 @@ export const plug = {
       message: {
         en: 'Local session refused, falling back to cloud.',
         fr: 'Session locale refusée, bascule sur le cloud.',
+        de: 'Lokale Sitzung abgelehnt, Wechsel zur Cloud.',
+        es: 'Sesión local rechazada, cambio a la nube.',
       },
     };
   },
