@@ -3,10 +3,10 @@
   "type": "device",
   "name": "Hager domovea / coviva",
   "description": {
-    "en": "Hager domovea / coviva integration for Gladys Assistant.",
-    "fr": "Intégration Hager domovea / coviva pour Gladys Assistant.",
-    "de": "Hager domovea / coviva-Integration für Gladys Assistant.",
-    "es": "Integración de Hager domovea / coviva para Gladys Assistant."
+    "en": "Control your Hager domovea / coviva box and its devices from Gladys.",
+    "fr": "Pilotez votre box Hager domovea / coviva et ses appareils depuis Gladys.",
+    "de": "Steuere deine Hager domovea / coviva Box und ihre Geräte über Gladys.",
+    "es": "Controla tu box Hager domovea / coviva y sus dispositivos desde Gladys."
   },
   "version": "1.0.0",
   "docker_image": "ghcr.io/gboulvin/gladys-hager-domovea-coviva:1.0.0",
